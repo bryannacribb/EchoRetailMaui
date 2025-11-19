@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EchoRetailMaui.MainPage">
+
+
+
+    <ScrollView>
+        <VerticalStackLayout
+            Spacing="0"
+            Padding="0,0"
+            VerticalOptions="Center">
+
+            <Grid HeightRequest="250">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <StackLayout Grid.Column="0" BackgroundColor="#464A4F">
+                         <Label Text="Connection Redesigned, in" />
+                        <Label Text="One Platform" />
+                        <Label Text="Directly connect with your audience and grow in one space" />
+
+                        <Label Text="EchoVine brings strength in connections in growth for you" />
+                        <Label Text="and your platform" />
+                        <Image Source="yourimage.png" />
+                        <Button Text="Sign Up" Clicked="OnSignUp_Clicked"/>
+                </StackLayout>
+                <StackLayout Grid.Column="1" BackgroundColor="LightGray">
+                    <Label Text="Panel 2" />
+                    <Image Source="graphmain.PNG" />
+                </StackLayout>
+            </Grid>
+            <Grid HeightRequest="50">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <StackLayout Grid.Column="0" BackgroundColor="#000000">
+
+                </StackLayout>
+                <StackLayout Grid.Column="1" BackgroundColor="#000000">
+
+                </StackLayout>
+            </Grid>
+
+
+           
+            <Grid HeightRequest="250">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <StackLayout Grid.Column="0" BackgroundColor="LightGray">
+                    <Label Text="Panel 1" />
+                    <Image Source="yourimage.png" />
+                </StackLayout>
+                <StackLayout Grid.Column="1" BackgroundColor="#464A4F">
+                    <Label Text="Panel 2" />
+                    <Image Source="yourimage.png" />
+                </StackLayout>
+            </Grid>
+
+            <Grid HeightRequest="50">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <StackLayout Grid.Column="0" BackgroundColor="#000000">
+
+                </StackLayout>
+                <StackLayout Grid.Column="1" BackgroundColor="#000000">
+
+                </StackLayout>
+            </Grid>
+            <Grid HeightRequest="250">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <StackLayout Grid.Column="0" BackgroundColor="#464A4F">
+                    <Label Text="Panel 1" />
+                    <Image Source="yourimage.png" />
+                </StackLayout>
+                <StackLayout Grid.Column="1" BackgroundColor="LightGray">
+                    <Label Text="Panel 2" />
+                    <Image Source="yourimage.png" />
+                </StackLayout>
+            </Grid>
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

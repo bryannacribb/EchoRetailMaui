@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EchoRetailMaui.SignUpPage"
+             Title="Create Account">
+    <StackLayout>
+        <Label Text="Username" />
+        <Entry x:Name="usernameEntry" />
+        <Label Text="Email" />
+        <Entry x:Name="emailEntry" Keyboard="Email" />
+        <Label Text="Password" />
+        <Entry x:Name="passwordEntry" IsPassword="True" />
+        <Label Text="Confirm Password" />
+        <Entry x:Name="confirmPasswordEntry" IsPassword="True" />
+        <Button Text="Create Account" Clicked="OnCreateAccountClicked" />
+    </StackLayout>
+</ContentPage>
